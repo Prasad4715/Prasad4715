@@ -187,9 +187,9 @@ career_interests:
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Prasad4715&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8&include_all_commits=true" alt="GitHub statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Prasad4715&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8" alt="GitHub statistics" />
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prasad4715&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" alt="Most used repository languages" />
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prasad4715&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8&hide=jupyter%20notebook&custom_title=Programming%20Languages" alt="Programming Languages" />
 
 <br/>
 
