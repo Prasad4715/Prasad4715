@@ -90,7 +90,7 @@ AI-powered traffic challan assistant providing explanations of traffic violation
 
 `Python` `Gemini` `LangGraph` `ChromaDB` `FastAPI`
 
-<a href="https://github.com/Prasad4715/Sanjivani-GenAI-Training-Examate">
+<a href="https://github.com/Prasad4715/chalancheck-ai">
 <img src="https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
